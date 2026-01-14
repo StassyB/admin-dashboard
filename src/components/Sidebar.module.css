@@ -1,0 +1,61 @@
+.sidebar {
+  width: 240px;
+  background: var(--card);
+  border-right: 1px solid var(--border);
+  transition: width 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.collapsed {
+  width: 72px;
+}
+
+.logo {
+  height: 100px; /* increased from 80px */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  padding: 10px 0; /* more spacing */
+}
+
+.logoFull {
+  height: 70px;  /* increased from 50px for maximum visibility */
+  transition: all 0.25s ease;
+}
+
+.logoIcon {
+  height: 32px; /* stays small when collapsed */
+  transition: all 0.25s ease;
+}
+
+.menu {
+  padding: 10px;
+}
+
+.menuItem {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 14px;
+  font-size: 13px;
+  color: var(--muted);
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.menuItem:hover {
+  background: var(--hover);
+  color: var(--primary);
+}
+
+.active {
+  background: var(--primary);
+  color: white;
+}
+
+.icon {
+  font-size: 16px;
+}

@@ -1,0 +1,153 @@
+.header {
+  height: 100px; /* align with sidebar logo */
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  border-bottom: 1px solid var(--border);
+  background: var(--card);
+  gap: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 1023;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-left: 16px;
+  color: var(--text);
+}
+
+.actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Search */
+.search {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--card);
+}
+
+.search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 13px;
+}
+
+/* Generic buttons */
+.iconBtn {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.iconBtn:hover {
+  background: var(--hover);
+}
+
+/* Primary Add button */
+.primary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  background: var(--primary);
+  color: white;
+}
+
+.primary:hover {
+  opacity: 0.9;
+}
+
+/* Notifications dropdown */
+.notificationContainer {
+  position: relative;
+}
+
+.notificationDropdown {
+  position: absolute;
+  top: 42px;
+  right: 0;
+  min-width: 180px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  z-index: 999;
+}
+
+.notificationDropdown .dropdownItem {
+  padding: 8px 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.notificationDropdown .dropdownItem:hover {
+  background: var(--hover);
+}
+
+/* Profile dropdown */
+.profileContainer {
+  position: relative;
+}
+
+.profileDropdown {
+  position: absolute;
+  top: 42px;
+  right: 0;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  min-width: 140px;
+  display: flex;
+  flex-direction: column;
+  z-index: 999;
+}
+
+.dropdownItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  font-size: 13px;
+  width: 100%;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.dropdownItem:hover {
+  background: var(--hover);
+}
+
+.actions > * {
+  display: flex;
+  align-items: center;
+}
+
+/* Responsive */
+@media (max-width: 575px) {
+  .header {
+    padding: 0 12px;
+  }
+}
